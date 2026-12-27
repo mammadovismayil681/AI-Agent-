@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: mobil-tetbiq-layihesi
+    runtime: python
+    plan: free
+    region: frankfurt
+    branch: main
+    buildCommand: pip install -r requirements.txt && cd frontend && npm ci --include=dev && npm run build
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/sirket
+    # Chat üçün Render panelində CHAT_URL əlavə edin (n8n-in https:// ünvanı).
+    # CHAT_URL olmayanda chat düyməsi görünmür.
