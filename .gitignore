@@ -1,0 +1,9 @@
+venv/
+node_modules/
+frontend/dist/
+__pycache__/
+server.log
+server.pid
+.env
+.vscode/
+.DS_Store

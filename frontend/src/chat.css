@@ -1,0 +1,22 @@
+/* Yalnız @n8n/chat-in dəyişənləri: saytın qalan hissəsinə təsir etmir.
+   Paket törəmə rəngləri :root-da hesablayır, ona görə burada təyin olunur. */
+html:root {
+  --chat--font-family: 'Onest Variable', system-ui, sans-serif;
+  --chat--color--primary: #0f6b5c;
+  --chat--color--primary-shade-50: #0d5e51;
+  --chat--color--primary--shade-100: #0a4d42;
+  --chat--color--secondary: #0f6b5c;
+  --chat--color-secondary-shade-50: #0d5e51;
+  --chat--color-dark: #14211e;
+  --chat--color-light: #f3f7f6;
+  --chat--header--background: #0f6b5c;
+  --chat--header--color: #fff;
+  --chat--heading--font-size: 1.25rem;
+  --chat--border-radius: 12px;
+  --chat--window--border-radius: 16px;
+  --chat--message--font-size: 0.9375rem;
+  --chat--toggle--size: 60px;
+}
+
+/* Yaşıl fonun üstündə də seçilsin. */
+#n8n-chat .chat-window-toggle { box-shadow: 0 0 0 2px #fff; }
